@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+  background-color: #f7f8f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Main Container */
+.app-container {
+  /* Dimensions to simulate a mobile app view, or a card */
+  width: 100%;
+  max-width: 375px;
+  height: 80vh;
+  min-height: 600px;
+
+  /* Flexbox magic to push buttons to the bottom */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  /* Pushes content to the bottom */
+
+  /* Styling */
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  padding: 40px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Decoration */
+.app-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 40%;
+
+  border-radius: 24px 24px 0 0;
+  z-index: 1;
+}
+
+.content-area {
+  flex-grow: 1;
+  z-index: 1;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.content-area h1 {
+  color: black;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.content-area p {
+  color: black;
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+/* Button Container */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 2;
+}
+
+/* Premium Button Styling */
+.btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #6C25FF;
+  color: white;
+  box-shadow: 0 4px 14px rgba(108, 37, 255, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #5b1ae3;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(108, 37, 255, 0.4);
+}
+
+.btn-secondary {
+  background-color: #f0edfb;
+  color: #1c1c1c;
+}
+
+.btn-secondary:hover {
+  background-color: #e3deef;
+  transform: translateY(-2px);
+}
+
+.Details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 2;
+}
+
+.Details input {
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid #6C25FF;
+  transition: all 0.3s ease;
+}
+
+.radio-label {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  z-index: 2;
+}
+
+.new_app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f7f8f9;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  padding: 40px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.final_app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f7f8f9;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  padding: 40px 24px;
+  position: relative;
+  overflow: hidden;
+}
